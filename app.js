@@ -3,7 +3,7 @@
    ===================================================== */
 
 // How long the tree is shown before the gift appears (in seconds)
-const TREE_SECONDS = 6;
+const TREE_SECONDS = 3.5;
 
 // How long the gift box shakes before it opens (in seconds)
 const BOX_SECONDS = 2.3;
