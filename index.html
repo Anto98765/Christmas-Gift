@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Christmas Gift for You</title>
+  <meta name="theme-color" content="#102248">
+  <link rel="icon" href="images/icon-192.png">
+
+  <!-- These lines make "Add to Home Screen" work nicely on iPhone -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="My Gift">
+  <link rel="apple-touch-icon" href="images/icon-180.png">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- manifest.json (needed for installing on Android) is added by app.js -->
+</head>
+<body>
+
+  <!-- Falling snow (the flakes are created in app.js) -->
+  <div id="snow" aria-hidden="true"></div>
+
+  <!-- ============ SCREEN 1: ask for the name ============ -->
+  <main id="screen-name" class="screen">
+    <h1><label for="name-input">A Christmas Gift for</label></h1>
+
+    <!-- The form looks like a paper gift tag -->
+    <form id="name-form" class="tag" autocomplete="off" novalidate>
+      <span class="tag-hole" aria-hidden="true"></span>
+      <input id="name-input" type="text" maxlength="24" placeholder="Write your name" dir="auto">
+      <p id="name-error" class="error" role="alert"></p>
+      <button type="submit" class="button">Open my gift</button>
+    </form>
+  </main>
+
+  <!-- ============ SCREEN 2: the Christmas tree ============ -->
+  <section id="screen-tree" class="screen">
+    <img class="tree" src="images/tree.svg" alt="A decorated Christmas tree with a golden star">
+    <h2 class="greeting">Merry Christmas <bdi class="user-name"></bdi></h2>
+  </section>
+
+  <!-- ============ SCREEN 3: the gift ============ -->
+  <section id="screen-gift" class="screen">
+    <h2 class="gift-heading">A gift for <bdi class="user-name"></bdi></h2>
+
+    <div class="gift-stage">
+      <!-- The wrapped box: it shakes, then the lid flies away -->
+      <svg class="box" viewBox="0 0 300 300" aria-hidden="true">
+        <g class="box-body">
+          <rect x="55" y="135" width="190" height="140" rx="10" fill="#1d7a50"/>
+          <rect x="130" y="135" width="40" height="140" fill="#f2c45a"/>
+        </g>
+        <g class="lid">
+          <rect x="40" y="100" width="220" height="48" rx="10" fill="#259565"/>
+          <rect x="130" y="100" width="40" height="48" fill="#ffd97a"/>
+          <path d="M150 100C100 30 45 55 70 85C90 108 125 102 150 100ZM150 100C200 30 255 55 230 85C210 108 175 102 150 100Z"
+                fill="none" stroke="#f2c45a" stroke-width="16" stroke-linejoin="round"/>
+          <circle cx="150" cy="99" r="16" fill="#ffd97a"/>
+        </g>
+      </svg>
+
+      <!-- The gift that comes out of the box -->
+      <div class="prize">
+        <img id="gift-image" src="images/scarf.svg" alt="">
+      </div>
+    </div>
+
+    <div class="gift-info">
+      <h3 id="gift-title"></h3>
+      <p id="gift-message"></p>
+
+      <button type="button" id="install-button" class="button">Keep my gift on my phone</button>
+      <p id="install-help" class="help" hidden></p>
+      <p id="offline-status" class="note"></p>
+      <button type="button" id="replay-button" class="link-button">See my tree again</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

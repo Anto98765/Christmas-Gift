@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="A Christmas winter shirt">
+  <clipPath id="sh"><path d="M108 42 C122 60 178 60 192 42 L236 60 C258 70 270 100 284 196 L240 208 L222 128 L222 262 C222 268 218 270 212 270 L88 270 C82 270 78 268 78 262 L78 128 L60 208 L16 196 C30 100 42 70 64 60 Z"/></clipPath>
+  <path d="M108 42 C122 60 178 60 192 42 L236 60 C258 70 270 100 284 196 L240 208 L222 128 L222 262 C222 268 218 270 212 270 L88 270 C82 270 78 268 78 262 L78 128 L60 208 L16 196 C30 100 42 70 64 60 Z" fill="#c62c3b"/>
+  <g clip-path="url(#sh)">
+    <!-- white band with little trees -->
+    <rect x="0" y="126" width="300" height="100" fill="#f6f9fd"/>
+    <path d="M0 148 L15 136 L30 148 L45 136 L60 148 L75 136 L90 148 L105 136 L120 148 L135 136 L150 148 L165 136 L180 148 L195 136 L210 148 L225 136 L240 148 L255 136 L270 148 L285 136 L300 148" stroke="#17714a" stroke-width="5" fill="none"/>
+    <path d="M0 204 L15 216 L30 204 L45 216 L60 204 L75 216 L90 204 L105 216 L120 204 L135 216 L150 204 L165 216 L180 204 L195 216 L210 204 L225 216 L240 204 L255 216 L270 204 L285 216 L300 204" stroke="#c62c3b" stroke-width="5" fill="none"/>
+    <path d="M105 162l13 17h-6l12 17h-38l12-17h-6z" fill="#17714a"/><rect x="102" y="196" width="6" height="6" fill="#6b3f24"/><path d="M150 162l13 17h-6l12 17h-38l12-17h-6z" fill="#17714a"/><rect x="147" y="196" width="6" height="6" fill="#6b3f24"/><path d="M195 162l13 17h-6l12 17h-38l12-17h-6z" fill="#17714a"/><rect x="192" y="196" width="6" height="6" fill="#6b3f24"/>
+    <path d="M93.0 92.0L107.0 92.0M96.5 85.9L103.5 98.1M103.5 85.9L96.5 98.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M123.0 108.0L137.0 108.0M126.5 101.9L133.5 114.1M133.5 101.9L126.5 114.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M143.0 84.0L157.0 84.0M146.5 77.9L153.5 90.1M153.5 77.9L146.5 90.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M163.0 108.0L177.0 108.0M166.5 101.9L173.5 114.1M173.5 101.9L166.5 114.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M193.0 92.0L207.0 92.0M196.5 85.9L203.5 98.1M203.5 85.9L196.5 98.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M45.0 108.0L59.0 108.0M48.5 101.9L55.5 114.1M55.5 101.9L48.5 114.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M241.0 108.0L255.0 108.0M244.5 101.9L251.5 114.1M251.5 101.9L244.5 114.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M103.0 245.0L117.0 245.0M106.5 238.9L113.5 251.1M113.5 238.9L106.5 251.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M143.0 240.0L157.0 240.0M146.5 233.9L153.5 246.1M153.5 233.9L146.5 246.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M183.0 245.0L197.0 245.0M186.5 238.9L193.5 251.1M193.5 238.9L186.5 251.1" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M37.0 184.0L49.0 184.0M40.0 178.8L46.0 189.2M46.0 178.8L40.0 189.2" stroke="#c62c3b" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M251.0 184.0L263.0 184.0M254.0 178.8L260.0 189.2M260.0 178.8L254.0 189.2" stroke="#c62c3b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- collar, cuffs and hem -->
+  <path d="M108 42C122 62 178 62 192 42" stroke="#17714a" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M19 189L62 201M281 189L238 201" stroke="#17714a" stroke-width="16"/>
+  <rect x="78" y="254" width="144" height="18" rx="7" fill="#17714a"/>
+  <path d="M94 258v10M110 258v10M126 258v10M142 258v10M158 258v10M174 258v10M190 258v10M206 258v10" stroke="#0f5137" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 126V100M222 126V100" stroke="#8e1826" stroke-width="3" stroke-linecap="round"/>
+</svg>

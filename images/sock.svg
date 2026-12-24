@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="300" height="320" role="img" aria-label="A pair of Christmas socks">
+  <g transform="translate(122 36) rotate(-9)">
+    <clipPath id="s1"><path d="M0 0 H82 V128 C82 148 92 158 112 168 C142 183 147 206 134 222 C121 238 97 236 74 224 L26 198 C8 188 0 172 0 150 Z"/></clipPath>
+    <path d="M0 0 H82 V128 C82 148 92 158 112 168 C142 183 147 206 134 222 C121 238 97 236 74 224 L26 198 C8 188 0 172 0 150 Z" fill="#17714a"/>
+    <g clip-path="url(#s1)">
+      <rect x="-10" y="46" width="120" height="9" fill="#c62c3b"/><rect x="-10" y="96" width="120" height="9" fill="#c62c3b"/><path d="M12.0 75.0L28.0 75.0M16.0 68.1L24.0 81.9M24.0 68.1L16.0 81.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M53.0 75.0L69.0 75.0M57.0 68.1L65.0 81.9M65.0 68.1L57.0 81.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M33.0 122.0L49.0 122.0M37.0 115.1L45.0 128.9M45.0 115.1L37.0 128.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M12.0 31.0L28.0 31.0M16.0 24.1L24.0 37.9M24.0 24.1L16.0 37.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M53.0 31.0L69.0 31.0M57.0 24.1L65.0 37.9M65.0 24.1L57.0 37.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <circle cx="128" cy="220" r="34" fill="#c62c3b"/>
+      <ellipse cx="6" cy="184" rx="30" ry="34" fill="#c62c3b"/>
+    </g>
+    <!-- cuff -->
+    <rect x="-6" y="-14" width="94" height="30" rx="9" fill="#f6f9fd"/>
+    <path d="M8 -9v20M22 -9v20M36 -9v20M50 -9v20M64 -9v20M76 -9v20" stroke="#d5e0ee" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(52 66) rotate(7)">
+    <clipPath id="s2"><path d="M0 0 H82 V128 C82 148 92 158 112 168 C142 183 147 206 134 222 C121 238 97 236 74 224 L26 198 C8 188 0 172 0 150 Z"/></clipPath>
+    <path d="M0 0 H82 V128 C82 148 92 158 112 168 C142 183 147 206 134 222 C121 238 97 236 74 224 L26 198 C8 188 0 172 0 150 Z" fill="#c62c3b"/>
+    <g clip-path="url(#s2)">
+      <rect x="-10" y="46" width="120" height="9" fill="#17714a"/><rect x="-10" y="96" width="120" height="9" fill="#17714a"/><path d="M12.0 75.0L28.0 75.0M16.0 68.1L24.0 81.9M24.0 68.1L16.0 81.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M53.0 75.0L69.0 75.0M57.0 68.1L65.0 81.9M65.0 68.1L57.0 81.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M33.0 122.0L49.0 122.0M37.0 115.1L45.0 128.9M45.0 115.1L37.0 128.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M12.0 31.0L28.0 31.0M16.0 24.1L24.0 37.9M24.0 24.1L16.0 37.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M53.0 31.0L69.0 31.0M57.0 24.1L65.0 37.9M65.0 24.1L57.0 37.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <circle cx="128" cy="220" r="34" fill="#17714a"/>
+      <ellipse cx="6" cy="184" rx="30" ry="34" fill="#17714a"/>
+    </g>
+    <!-- cuff -->
+    <rect x="-6" y="-14" width="94" height="30" rx="9" fill="#f6f9fd"/>
+    <path d="M8 -9v20M22 -9v20M36 -9v20M50 -9v20M64 -9v20M76 -9v20" stroke="#d5e0ee" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

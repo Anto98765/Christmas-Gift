@@ -1,0 +1,288 @@
+/* =====================================================
+   COLOURS  (change them here and the whole site follows)
+   ===================================================== */
+:root {
+  --night: #102248;      /* main blue of the sky */
+  --night-dark: #081230;
+  --holly: #c62c3b;      /* red */
+  --holly-dark: #8e1826;
+  --pine: #17714a;       /* green */
+  --gold: #f2c45a;
+  --snow: #f6f9fd;
+  --paper: #fff7e6;      /* the gift tag */
+  --ink: #24304f;
+}
+
+/* =====================================================
+   FONTS  (saved inside the project, so they work offline)
+   ===================================================== */
+@font-face { font-family: "Christmas"; src: url("fonts/christmas.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+/* used automatically when the name is written in Arabic */
+@font-face { font-family: "ArabicNames"; src: url("fonts/arabic.woff2") format("woff2"); font-weight: 700; font-display: swap;
+             unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+
+/* =====================================================
+   BASICS
+   ===================================================== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+body {
+  font-family: "Nunito", "ArabicNames", sans-serif;
+  color: var(--snow);
+  background: var(--night-dark);
+  overflow: hidden;
+}
+
+h1, h2, h3 {
+  font-family: "Christmas", "ArabicNames", cursive;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================================
+   SCREENS + THE TRANSITION BETWEEN THEM
+   ===================================================== */
+.screen {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  gap: 18px;
+  padding: 24px 20px max(24px, env(safe-area-inset-bottom));
+  visibility: hidden;
+}
+.screen.leaving { visibility: visible; z-index: 1; }
+.screen.show    { visibility: visible; z-index: 2; animation: open-circle 1.2s ease-in-out both; }
+
+/* the new screen appears inside a growing circle */
+@keyframes open-circle {
+  from { clip-path: circle(0% at 50% 50%); }
+  to   { clip-path: circle(150% at 50% 50%); }
+}
+
+/* background of each screen: night sky, stars and snowy ground */
+#screen-name, #screen-tree {
+  background:
+    radial-gradient(ellipse 90% 20% at 15% 106%, #dcebfb 0 60%, transparent 61%),
+    radial-gradient(ellipse 100% 17% at 90% 107%, #f6f9fd 0 60%, transparent 61%),
+    radial-gradient(1.5px 1.5px at 12% 14%, #fff 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 78% 9%, #fff 50%, transparent 52%),
+    radial-gradient(2px 2px at 88% 33%, #ffe9a3 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 33% 6%, #fff 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 7% 46%, #fff 50%, transparent 52%),
+    radial-gradient(2px 2px at 62% 22%, #fff 50%, transparent 52%),
+    linear-gradient(var(--night-dark), var(--night) 55%, #2a4b86);
+}
+#screen-gift {
+  background: radial-gradient(circle at 50% 38%, #a3202f, #6b1020 55%, #340712);
+}
+
+/* =====================================================
+   SCREEN 1: title + gift tag
+   ===================================================== */
+h1 {
+  font-size: clamp(2.6rem, 12vw, 5rem);
+  text-shadow: 0 4px 0 var(--holly-dark), 0 0 30px rgba(242, 196, 90, .45);
+}
+
+.tag {
+  position: relative;
+  width: min(100%, 360px);
+  margin: 26px 0 40px;
+  padding: 62px 28px 26px;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  /* pointed top, like a real gift tag */
+  clip-path: polygon(22% 0, 78% 0, 100% 17%, 100% 100%, 0 100%, 0 17%);
+}
+.tag::after {            /* red stitched border */
+  content: "";
+  position: absolute;
+  inset: 62px 12px 12px;
+  inset-block-start: 56px;
+  border: 2px dashed rgba(198, 44, 59, .45);
+  pointer-events: none;
+}
+.tag-hole {
+  position: absolute;
+  top: 16px;
+  left: calc(50% - 13px);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--night);
+  border: 5px solid var(--gold);
+}
+
+#name-input {
+  width: 100%;
+  border: 0;
+  border-bottom: 3px solid var(--pine);
+  background: transparent;
+  color: var(--ink);
+  font-family: "Christmas", "ArabicNames", cursive;
+  font-size: 2rem;
+  text-align: center;
+  padding: 6px 0;
+  outline: none;
+}
+#name-input::placeholder { color: #8b8f9e; font-family: "Nunito", sans-serif; font-size: 1.1rem; }
+#name-input:focus { border-bottom-color: var(--holly); }
+
+.error { min-height: 1.6em; margin: 4px 0; color: var(--holly); font-weight: 800; font-size: .95rem; }
+
+/* =====================================================
+   BUTTONS AND SMALL TEXT
+   ===================================================== */
+.button {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font: 800 1.05rem "Nunito", sans-serif;
+  color: #fff;
+  background: var(--holly);
+  box-shadow: 0 5px 0 var(--holly-dark);
+  cursor: pointer;
+}
+.button:hover  { filter: brightness(1.1); }
+.button:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--holly-dark); }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+.link-button {
+  border: 0;
+  background: none;
+  color: var(--snow);
+  font: 400 .95rem "Nunito", sans-serif;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.note { font-size: .85rem; margin-top: 14px; opacity: .85; }
+
+/* =====================================================
+   SCREEN 2: tree + greeting
+   ===================================================== */
+.tree {
+  width: min(96vw, 560px);
+  height: min(68vh, 640px);
+  object-fit: contain;
+  animation: rise 1.4s .5s ease-out both;
+}
+.greeting {
+  font-size: clamp(2.2rem, 10vw, 4.2rem);
+  color: #fff;
+  background: var(--holly);
+  border: 3px solid var(--gold);
+  border-radius: 18px;
+  padding: 10px 24px 14px;
+  max-width: 100%;
+  animation: rise 1s 1.3s ease-out both;
+}
+.greeting .user-name { display: block; }   /* name on its own line */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(40px) scale(.9); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* =====================================================
+   SCREEN 3: box opening + the gift
+   ===================================================== */
+.gift-heading { font-size: clamp(2.2rem, 10vw, 3.6rem); }
+
+.gift-stage {
+  position: relative;
+  flex-shrink: 0;
+  width: min(80vw, 42vh, 340px);
+  aspect-ratio: 1;
+}
+.box, .prize { position: absolute; inset: 0; width: 100%; height: 100%; }
+.box { overflow: visible; }
+
+/* golden plate under the gift */
+.prize {
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffaf0 0 45%, #ffe2a0 72%, #e8ac3c);
+  box-shadow: 0 0 60px 12px rgba(255, 214, 120, .45);
+  padding: 9%;
+  opacity: 0;
+}
+.prize img { width: 100%; height: 100%; object-fit: contain; }
+
+.gift-info { text-align: center; max-width: 420px; opacity: 0; visibility: hidden; }
+.gift-info h3 { font-size: 2.1rem; color: var(--gold); }
+.gift-info p#gift-message { margin: 6px 0 20px; line-height: 1.6; }
+.help {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.7;
+  white-space: pre-line;   /* keeps each step on its own line */
+  text-align: start;
+}
+
+/* the box shakes while it is closed */
+#screen-gift.show .box { animation: shake 1.6s .5s ease-in-out; }
+@keyframes shake {
+  0%, 100%      { transform: none; }
+  15%, 45%, 75% { transform: rotate(-7deg); }
+  30%, 60%, 90% { transform: rotate(7deg); }
+}
+
+/* "opened" is added by app.js when it is time to show the gift */
+#screen-gift.opened .box       { animation: none; }
+#screen-gift.opened .lid       { animation: lid-fly .8s ease-in forwards; }
+#screen-gift.opened .box-body  { animation: fade-out .5s .4s forwards; }
+#screen-gift.opened .prize     { animation: pop .9s .45s cubic-bezier(.2, 1.5, .4, 1) forwards; }
+#screen-gift.opened .gift-info { visibility: visible; animation: rise .8s 1s both; }
+
+@keyframes lid-fly  { to { transform: translate(60px, -170px) rotate(35deg); opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+@keyframes pop      { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+
+/* =====================================================
+   FALLING SNOW
+   ===================================================== */
+#snow { position: fixed; inset: 0; z-index: 5; pointer-events: none; overflow: hidden; }
+.flake {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: #fff;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translate(40px, 105vh); }
+}
+
+/* for people who turned off animations on their phone */
+@media (prefers-reduced-motion: reduce) {
+  #snow { display: none; }
+  .screen.show, .tree, .greeting, #screen-gift.show .box { animation: none; }
+}
+
+/* phone turned sideways */
+@media (max-height: 500px) {
+  h1 { font-size: 2.4rem; }
+  .tag { margin: 0; padding-block: 48px 18px; }
+  .tag::after { inset-block-start: 44px; }
+  .tag-hole { top: 10px; }
+  .screen { gap: 8px; padding-block: 12px; }
+  .tree { height: 62vh; }
+  .greeting { font-size: 1.7rem; padding: 6px 18px 8px; }
+  .greeting .user-name { display: inline; }
+}

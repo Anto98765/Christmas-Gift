@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="A Christmas scarf">
+  <!-- fringes -->
+  <path d="M62 249l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M69 250l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M77 252l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M84 253l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M92 255l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M99 256l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M107 258l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M114 259l-5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M192 245l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M199 244l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M206 242l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M213 241l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M221 239l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M228 238l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M235 236l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/><path d="M242 235l5 30" stroke="#f6f9fd" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- the two hanging ends -->
+  <clipPath id="l"><path d="M92 92 L148 106 L118 262 L58 250 Z"/></clipPath>
+  <path d="M92 92 L148 106 L118 262 L58 250 Z" fill="#c62c3b"/>
+  <g clip-path="url(#l)"><g transform="rotate(11 103 180)"><rect x="0" y="128" width="300" height="16" fill="#17714a"/><rect x="0" y="150" width="300" height="6" fill="#f6f9fd"/><rect x="0" y="196" width="300" height="6" fill="#f6f9fd"/><rect x="0" y="208" width="300" height="16" fill="#17714a"/><rect x="0" y="230" width="300" height="5" fill="#f2c45a"/></g><path d="M81.0 175.0L107.0 175.0M87.5 163.7L100.5 186.3M100.5 163.7L87.5 186.3" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none"/></g>
+  <clipPath id="r"><path d="M158 100 L214 90 L246 236 L188 248 Z"/></clipPath>
+  <path d="M158 100 L214 90 L246 236 L188 248 Z" fill="#c62c3b"/>
+  <g clip-path="url(#r)"><g transform="rotate(-11 200 180)"><rect x="0" y="128" width="300" height="16" fill="#17714a"/><rect x="0" y="150" width="300" height="6" fill="#f6f9fd"/><rect x="0" y="196" width="300" height="6" fill="#f6f9fd"/><rect x="0" y="208" width="300" height="16" fill="#17714a"/><rect x="0" y="230" width="300" height="5" fill="#f2c45a"/></g><path d="M189.0 175.0L215.0 175.0M195.5 163.7L208.5 186.3M208.5 163.7L195.5 186.3" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none"/></g>
+  <!-- the loop around the neck -->
+  <clipPath id="lp"><path d="M62 74 C62 30 238 30 238 74 C238 122 62 122 62 74 Z M100 70 C100 90 200 90 200 70 C200 54 100 54 100 70 Z" clip-rule="evenodd"/></clipPath>
+  <path d="M62 74 C62 30 238 30 238 74 C238 122 62 122 62 74 Z M100 70 C100 90 200 90 200 70 C200 54 100 54 100 70 Z" fill="#d63a46" fill-rule="evenodd"/>
+  <g clip-path="url(#lp)" stroke="#17714a" stroke-width="15" fill="none"><path d="M84 30l24 100M140 20l8 110M196 26l-12 104M242 46l-34 74"/></g>
+  <path d="M70 88C100 118 200 118 230 88" stroke="#8e1826" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+</svg>
