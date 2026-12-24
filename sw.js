@@ -4,7 +4,7 @@
 
 // IMPORTANT: after you edit ANY file, change v1 to v2 (then v3 ...),
 // otherwise phones keep showing the old saved copy.
-const CACHE_NAME = "christmas-gift-v3";
+const CACHE_NAME = "christmas-gift-v4";
 
 // Every file the app needs. Add new files to this list.
 const FILES = [
@@ -14,7 +14,8 @@ const FILES = [
   "app.js",
   "manifest.json",
   "images/tree.svg",
-  "images/sock.svg",
+  "images/snowglobe.svg",
+  "images/santahat.svg",
   "images/scarf.svg",
   "images/sweater.svg",
   "images/icon-180.png",

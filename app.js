@@ -11,10 +11,10 @@ const BOX_SECONDS = 2.3;
 // The three gifts. You can change the texts or use your own pictures.
 const GIFTS = [
   {
-    id: "socks",
-    title: "Christmas socks",
-    image: "images/sock.svg",
-    message: "Warm feet all winter long. Merry Christmas!"
+    id: "globe",
+    title: "A glass snow globe",
+    image: "images/snowglobe.svg",
+    message: "A little winter village to keep forever. Merry Christmas!"
   },
   {
     id: "scarf",
@@ -27,6 +27,12 @@ const GIFTS = [
     title: "A Christmas winter shirt",
     image: "images/sweater.svg",
     message: "Cosy, festive and ready for cold nights."
+  },
+  {
+    id: "hat",
+    title: "A Santa hat",
+    image: "images/santahat.svg",
+    message: "Ho ho ho! You are Santa's favourite helper."
   }
 ];
 
