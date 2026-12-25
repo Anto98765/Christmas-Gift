@@ -2,6 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Inside Instagram's browser: open this page in a real browser -->
+  <script>
+    const ua = navigator.userAgent;
+
+    if (/Android/.test(ua) && /Instagram|FBAN|FBAV/.test(ua)) {
+      // Android: when the page has finished loading, open it in Chrome
+      window.addEventListener("load", function () {
+        window.location.href = "intent://" + location.host + location.pathname + "#Intent;scheme=https;package=com.android.chrome;end";
+      });
+    } else if (/iPhone|iPad/.test(ua) && /Instagram/.test(ua)) {
+      // iPhone: ask Instagram to open the default browser
+      document.write('<meta http-equiv="refresh" content="0;url=instagram://extbrowser/?url=' + encodeURIComponent(location.href) + '">');
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>A Christmas Gift for You</title>
   <meta name="theme-color" content="#102248">

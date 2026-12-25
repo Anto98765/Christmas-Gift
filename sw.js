@@ -4,7 +4,7 @@
 
 // IMPORTANT: after you edit ANY file, change v1 to v2 (then v3 ...),
 // otherwise phones keep showing the old saved copy.
-const CACHE_NAME = "christmas-gift-v4";
+const CACHE_NAME = "christmas-gift-v5";
 
 // Every file the app needs. Add new files to this list.
 const FILES = [
